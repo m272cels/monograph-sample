@@ -7,5 +7,10 @@
 <br>
 
 <div>
-  <%= link_to "Back to assignments", assignments_path %>
+  <% if @project %>
+    <%= link_to "Back to project", project_path(@project) %>
+  <% else %>
+    <%# If we ever allow standalone assignments, this link would need to be updated %>
+    <%= link_to "Back to assignments index (currently unavailable)", "#" %>
+  <% end %>
 </div>

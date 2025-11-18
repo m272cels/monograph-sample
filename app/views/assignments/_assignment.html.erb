@@ -1,12 +1,12 @@
 <div id="<%= dom_id assignment %>">
   <div>
     <strong>Project:</strong>
-    <%= assignment.project_id %>
+    <%= assignment.project.name %>
   </div>
 
   <div>
     <strong>Staff:</strong>
-    <%= assignment.staff_id %>
+    <%= assignment.staff.name %>
   </div>
 
   <div>
@@ -14,4 +14,8 @@
     <%= assignment.hours %>
   </div>
 
+  <div>
+    <strong>Expense:</strong>
+    <%= number_to_currency(assignment.expense) %>
+  </div>
 </div>

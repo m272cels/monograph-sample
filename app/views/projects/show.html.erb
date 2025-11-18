@@ -1,6 +1,61 @@
 <p style="color: green"><%= notice %></p>
 
-<%= render @project %>
+<h1><%= @project.name %></h1>
+
+<div>
+  <strong>Budget:</strong>
+  <%= @project.budget %>
+</div>
+
+<div>
+  <strong>Total Expenses:</strong>
+  <%= @project.total_expenses %>
+</div>
+
+<div>
+  <strong>Remaining Budget:</strong>
+  <%= @project.budget - @project.total_expenses %>
+</div>
+
+<div>
+  <strong>Over Budget:</strong>
+  <% if @project.over_budget? %>
+    <span style="color: red;">Yes</span>
+  <% else %>
+    <span style="color: green;">No</span>
+  <% end %>
+</div>
+
+<h2>Assignments</h2>
+<div id="assignments">
+  <% if @project.assignments.any? %>
+    <% @project.assignments.each do |assignment| %>
+      <div>
+        <strong>Staff:</strong>
+        <%= assignment.staff.name %>
+      </div>
+      <div>
+        <strong>Rate:</strong>
+        <%= number_to_currency(assignment.staff.rate) %>
+      </div>
+      <div>
+        <strong>Hours:</strong>
+        <%= assignment.hours %>
+      </div>
+      <div>
+        <strong>Assignment Expense:</strong>
+        <%= number_to_currency(assignment.expense) %>
+      </div>
+      <p>
+        <%= link_to "Show this assignment", assignment %>
+      </p>
+    <% end %>
+  <% else %>
+    <p>No assignments for this project yet.</p>
+  <% end %>
+</div>
+
+<%= link_to "New Assignment", new_project_assignment_path(@project) %>
 
 <div>
   <%= link_to "Edit this project", edit_project_path(@project) %> |

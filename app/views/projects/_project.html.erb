@@ -9,4 +9,25 @@
     <%= project.budget %>
   </div>
 
+  <div>
+    <strong>Total Expenses:</strong>
+    <%= project.total_expenses %>
+  </div>
+
+  <div>
+    <strong>Remaining Budget:</strong>
+    <%= project.budget - project.total_expenses %>
+  </div>
+
+  <div>
+    <strong>Over Budget:</strong>
+    <% if project.over_budget? %>
+      <span style="color: red;">Yes</span>
+    <% else %>
+      <span style="color: green;">No</span>
+    <% end %>
+  </div>
+  <p>
+    <%= link_to "Show this project", project %>
+  </p>
 </div>
