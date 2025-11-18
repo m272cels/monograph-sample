@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  project: one
+  staff: one
+  hours: 1
+
+two:
+  project: two
+  staff: two
+  hours: 1
