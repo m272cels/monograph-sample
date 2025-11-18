@@ -2,7 +2,7 @@ require "test_helper"
 
 class AssignmentsControllerTest < ActionDispatch::IntegrationTest
   setup do
-    @assignment = assignments(:one)
+    @assignment = assignments(:john_one)
   end
 
   test "should get index" do

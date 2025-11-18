@@ -1,6 +1,11 @@
 # Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
 
-one:
+john_one:
   project: one
   staff: john
   hours: 10
+
+john_over_budget:
+  project: over_budget
+  staff: john
+  hours: 3 # 3 hours * 50.00 rate = 150.00. Project budget is 100.00.

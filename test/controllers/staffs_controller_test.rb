@@ -2,7 +2,7 @@ require "test_helper"
 
 class StaffsControllerTest < ActionDispatch::IntegrationTest
   setup do
-    @staff = staffs(:one)
+    @staff = staffs(:john)
   end
 
   test "should get index" do

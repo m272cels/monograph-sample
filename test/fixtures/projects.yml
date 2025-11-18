@@ -1,9 +1,9 @@
 # Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
 
 one:
-  name: MyString
-  budget: 9.99
+  name: "Project One"
+  budget: 1000.00
 
-two:
-  name: MyString
-  budget: 9.99
+over_budget:
+  name: "Project Over Budget"
+  budget: 100.00
