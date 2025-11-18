@@ -2,10 +2,5 @@
 
 one:
   project: one
-  staff: one
-  hours: 1
-
-two:
-  project: two
-  staff: two
-  hours: 1
+  staff: john
+  hours: 10
